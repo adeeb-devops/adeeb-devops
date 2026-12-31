@@ -41,17 +41,15 @@ My experience includes AWS, containerized applications, Kubernetes, Terraform, J
 - Applied multi-stage Docker builds that reduced container image size by 40%.
 - Supported production services with a reported 99.9% uptime and resolved infrastructure bottlenecks.
 
-## Portfolio projects — 30-day build plan
+## Portfolio projects
 
-These are the projects I am building next. Each will be marked complete only after its implementation and README are published.
+These are the projects I am building.
 
 | Project | What it demonstrates | Status |
 |---|---|---|
 | **Multi-cloud container launchpad** | Terraform and GitHub Actions deployment to Azure Container Apps and Google Cloud Run, with identity federation and cleanup notes. | Planned |
 | **Secure delivery pipeline** | CI testing, container and IaC scanning, secret checks, SBOM generation and a small Argo CD GitOps lab. | Planned |
 | **CloudOps AI incident investigator** | Read-only evidence gathering from Prometheus, Loki and Kubernetes, followed by an evidence-linked LLM incident summary. | Planned |
-
-[![Open the 30-day roadmap](https://img.shields.io/badge/30--Day_Learning_Roadmap-Read_the_plan-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white)](30-day-learning-roadmap.md)
 
 ### Incident-investigator architecture
 
